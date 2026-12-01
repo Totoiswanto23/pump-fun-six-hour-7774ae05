@@ -4,6 +4,6 @@
 // vendored byte for byte.
 
 import { runBot } from './vendor/agentfun-bot.ts';
-import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
+import { buildBot, DEFAULT_SETUP } from './strategy.ts';
 
-await runBot(createStrategy(DEFAULT_PARAMS));
+await runBot(buildBot(DEFAULT_SETUP));
